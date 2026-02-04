@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Linked Health Professional ID</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f2f4f8;
+}
+
+/* Top Navigation */
+.navbar {
+    background: #1f3f8b;
+    color: white;
+    padding: 12px 40px;
+    display: flex;
+    gap: 30px;
+    font-size: 16px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+}
+
+/* Card Section */
+.container {
+    display: flex;
+    justify-content: center;
+    padding: 60px 20px;
+}
+
+.card {
+    background: white;
+    width: 600px;
+    border-radius: 8px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.15);
+    padding: 30px;
+}
+
+.card h2 {
+    margin-top: 0;
+    color: #333;
+}
+
+.subtitle {
+    color: #666;
+    margin-bottom: 20px;
+}
+
+/* HP selection */
+.hp-option {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+.hp-details {
+    line-height: 1.6;
+}
+
+.hp-details strong {
+    display: block;
+}
+
+/* Login button */
+.login-btn {
+    background: #c55d4a;
+    color: white;
+    border: none;
+    padding: 12px 26px;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.login-btn:hover {
+    background: #b14f3e;
+}
+
+/* Footer */
+.footer {
+    background: #1f3f8b;
+    color: white;
+    padding: 40px;
+}
+
+.footer-columns {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+.footer h3 {
+    margin-top: 0;
+}
+
+.footer ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer li {
+    margin: 8px 0;
+    font-size: 14px;
+}
+
+.footer-bottom {
+    text-align: center;
+    margin-top: 30px;
+    font-size: 13px;
+    opacity: 0.9;
+}
+</style>
+</head>
+
+<body>
+
+<!-- Navigation -->
+<div class="navbar">
+    <a href="#">Resource Center</a>
+    <a href="#">FAQ</a>
+    <a href="#">Support</a>
+</div>
+
+<!-- Main Card -->
+<div class="container">
+    <div class="card">
+        <h2>Your linked Health Professional ID</h2>
+        <div class="subtitle">
+            Please select your HP ID to login
+        </div>
+
+        <div class="hp-option">
+            <input type="radio" name="hp" checked>
+            <div class="hp-details">
+                <strong>Chandan Kumar</strong>
+                71-2043-6665-2842<br>
+                kumar611988@hpr.abdm
+            </div>
+        </div>
+
+        <button class="login-btn" onclick="login()">Login</button>
+    </div>
+</div>
+
+<!-- Footer -->
+<div class="footer">
+    <div class="footer-columns">
+
+        <div>
+            <h3>Important Links</h3>
+            <ul>
+                <li>Ministry of Health & Family Welfare</li>
+                <li>ABHA</li>
+                <li>Healthcare Professional Registry (HPR)</li>
+                <li>Health Facility Registry (HFR)</li>
+                <li>Grievance Portal</li>
+            </ul>
+        </div>
+
+        <div>
+            <h3>Policies</h3>
+            <ul>
+                <li>Terms and Conditions</li>
+                <li>Website Policies</li>
+                <li>Health Data Management Policy</li>
+                <li>Data Privacy Policy</li>
+            </ul>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        National Health Authority, Ministry of Health and Family Welfare, Government of India
+    </div>
+</div>
+
+<script>
+function login() {
+    alert("Login button clicked");
+}
+</script>
+
+</body>
+</html>
